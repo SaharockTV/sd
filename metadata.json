@@ -1,0 +1,9 @@
+{
+  "name": "Disclon - Discord Clone",
+  "description": "A high-fidelity Discord-like application featuring real-time chat simulations, voice/video call UI with camera and screen sharing, and server/channel management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
